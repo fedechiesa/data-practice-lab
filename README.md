@@ -1,5 +1,7 @@
 # Data Practice Lab
 
+> **Portfolio overview (English):** A hands-on data engineering and analytics lab using synthetic retail data, SQL Server, Python and Pandas. Covers relational modeling, data generation, ingestion and business-oriented SQL analysis.
+
 Proyecto personal orientado a la práctica de **SQL, Python y análisis de datos** mediante un escenario simulado de ventas minoristas.
 
 El proyecto utiliza una base de datos relacional en **SQL Server** con información sobre clientes, productos, pedidos, pagos y movimientos de stock. A partir de estos datos se desarrollan consultas SQL, procesos de análisis con Python y Pandas, y ejercicios de exploración de datos.
