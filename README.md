@@ -130,7 +130,7 @@ Esto establece la base para desarrollar las siguientes etapas del proyecto: cons
 
 Para trabajar con el proyecto se necesita:
 
-- Python 3
+- Python 3.11 o superior (validación local con Python 3.13)
 - SQL Server
 - SQL Server Management Studio (SSMS) o una herramienta equivalente
 - ODBC Driver 17 for SQL Server
@@ -139,9 +139,23 @@ Para trabajar con el proyecto se necesita:
 ### 1. Clonar el repositorio
 
 ```bash id="c2kl6x"
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/fedechiesa/data-practice-lab.git
 cd data-practice-lab
 ```
+
+### Preparar las dependencias Python
+
+Desde PowerShell, en la raíz del proyecto:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+`requirements.txt` declara las versiones de pandas y pyodbc verificadas durante el
+mantenimiento. ODBC Driver 17 y SQL Server se instalan por separado. La generación de
+datos sintéticos en memoria no necesita una conexión SQL Server. `src/main.py` también
+carga la base: ejecutalo únicamente después de verificar la configuración local.
 
 ### 2. Crear la base de datos
 
